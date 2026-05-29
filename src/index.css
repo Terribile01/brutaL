@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Archivo Narrow", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom theme rules corresponding to brutalist-industrial specifications */
+  --color-brand-secondary: #006e16;
+  --color-brand-secondary-container: #00f93f;
+  --color-brand-neon: #00FF41;
+}
+
+/* Base resets & configurations */
+body {
+  font-family: var(--font-mono);
+  background-color: #f9f9f9;
+  color: #1b1b1b;
+}
+
+/* Brutalist UI helper classes ensuring strict sharp-corners and flat solid depth */
+.brutalist-border {
+  border: 3px solid #000000;
+}
+
+.brutalist-shadow-sm {
+  box-shadow: 4px 4px 0px #000000;
+}
+
+.brutalist-shadow {
+  box-shadow: 10px 10px 0px #000000;
+}
+
+.brutalist-shadow-lg {
+  box-shadow: 16px 16px 0px #000000;
+}
+
+.brutalist-shadow-neon {
+  box-shadow: 10px 10px 0px #00FF41;
+}
+
+/* Active pressed shift state mimicking physical mass being pushed downwards */
+.brutalist-active-shift:active {
+  transform: translate(6px, 6px);
+  box-shadow: 4px 4px 0px #000000;
+}
+
+/* Standard transition for buttons */
+.brutalist-transition {
+  transition: all 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.brutalist-card-hover {
+  transition: all 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.brutalist-card-hover:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 14px 14px 0px #000000;
+}
+
+.brutalist-card-hover:active {
+  transform: translate(4px, 4px);
+  box-shadow: 6px 6px 0px #000000;
+}
+
+/* Interactive grid line decorations */
+.brutalist-grid-line {
+  background-image: linear-gradient(to right, rgba(0,0,0,0.06) 1px, transparent 1px);
+  background-size: 16.66666% 100%;
+}
+
+/* Webkit scrollbar matching industrial themes */
+::-webkit-scrollbar {
+  width: 12px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-left: 3px solid #000000;
+}
+::-webkit-scrollbar-thumb {
+  background: #000000;
+  border: 2px solid #f1f1f1;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00f93f;
+}
